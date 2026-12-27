@@ -1,0 +1,41 @@
+# Secrets, tokens & credentials (NEVER commit!)
+GitHub_token.txt
+*token*.txt
+*.token
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+*.jks
+keystore.properties
+signing.properties
+export_presets.cfg.secrets
+
+# Godot 4.x generated caches & metadata
+.godot/
+.mono/
+*.translation
+*.import.tmp
+
+# Android & Gradle build outputs / exported binaries
+android/build/build/
+android/build/.gradle/
+android/build/libs/
+*.apk
+*.aab
+*.apks
+*.dex
+*.so
+
+# Backups, temp files & editor cruft
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.zip
+*.tar.gz
+__pycache__/
